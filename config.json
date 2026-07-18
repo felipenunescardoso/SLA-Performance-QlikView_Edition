@@ -1,0 +1,12 @@
+{
+    "arquivo_excel": "C:\SLA_Performance\Dados_Chamado.xlsx",
+    "aba_excel": "Dados",
+
+    "arquivo_fato": "C:\SLA_Performance\Fato_Chamados.csv",
+    "arquivo_dim_abertura": "C:\SLA_Performance\Dim_Calendario_Abertura.csv",
+    "arquivo_dim_fechamento": "C:\SLA_Performance\Dim_Calendario_Fechamento.csv",
+    "arquivo_projecoes": "C:\SLA_Performance\Projecoes.csv",
+    "arquivo_log": "C:\SLA_Performance\pipeline_log.txt",
+
+    "intervalo_segundos": 300
+}
